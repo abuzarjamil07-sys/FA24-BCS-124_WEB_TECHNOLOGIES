@@ -1,0 +1,37 @@
+/* My own small styles on top of Bootstrap */
+
+/* Logo */
+.navbar-brand {
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* Hero banner */
+.hero {
+  background-color: #1d2126;
+  color: white;
+  padding: 80px 0;
+}
+
+/* Make all product images the same square shape */
+.card-img-top {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* Keep the quantity box small */
+.qty-box {
+  max-width: 140px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #111;
+  color: #ddd;
+  margin-top: 40px;
+}
+
+.site-footer a {
+  color: #ddd;
+  text-decoration: none;
+}
