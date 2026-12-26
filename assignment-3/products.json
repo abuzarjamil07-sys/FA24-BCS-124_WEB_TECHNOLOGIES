@@ -1,0 +1,51 @@
+
+[
+    {
+        "id": 1,
+        "name": "Waterproof Hoop Earrings",
+        "price": 2200,
+        "image": "images/hoops.svg"
+    },
+    {
+        "id": 2,
+        "name": "Mini Stud Set",
+        "price": 1500,
+        "image": "images/studs.svg"
+    },
+    {
+        "id": 3,
+        "name": "Chain Necklace",
+        "price": 3200,
+        "image": "images/necklace.svg"
+    },
+    {
+        "id": 4,
+        "name": "Layered Bracelet",
+        "price": 2400,
+        "image": "images/bracelet.svg"
+    },
+    {
+        "id": 5,
+        "name": "Signet Ring",
+        "price": 1800,
+        "image": "images/ring.svg"
+    },
+    {
+        "id": 6,
+        "name": "Pearl Drop Earrings",
+        "price": 2600,
+        "image": "images/pearls.svg"
+    },
+    {
+        "id": 7,
+        "name": "Twist Anklet",
+        "price": 1400,
+        "image": "images/anklet.svg"
+    },
+    {
+        "id": 8,
+        "name": "Everyday Jewelry Set",
+        "price": 5500,
+        "image": "images/set.svg"
+    }
+]
