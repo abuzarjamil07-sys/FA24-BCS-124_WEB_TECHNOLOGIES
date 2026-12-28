@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quantity Stepper</title>
+</head>
+<body>
+
+    <h2>Product Quantity</h2>
+
+    <button onclick="quantity-- ; updateQuantity()">-</button>
+
+    <span id="quantity">1</span>
+
+    <button onclick="quantity++ ; updateQuantity()">+</button>
+
+    <script>
+        let quantity = 1;
+
+        function updateQuantity() {
+
+            if (quantity < 1) {
+                quantity = 1;
+            }
+
+            document.getElementById("quantity").innerHTML = quantity;
+        }
+    </script>
+
+</body>
+</html>

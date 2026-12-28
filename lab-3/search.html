@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Search</title>
+</head>
+<body>
+
+    <h2>Search Products</h2>
+
+    <input type="text" id="search" placeholder="Search products">
+
+    <ul id="productList"></ul>
+
+    <script>
+        let products = [
+            "Gold Necklace",
+            "Silver Bracelet",
+            "Gold Ring",
+            "Pearl Earrings",
+            "Diamond Ring",
+            "Silver Necklace",
+            "Gold Bracelet",
+            "Pearl Necklace",
+            "Stud Earrings",
+            "Anklet"
+        ];
+
+        let searchBox = document.getElementById("search");
+        let productList = document.getElementById("productList");
+
+        function showProducts() {
+
+            let searchText = searchBox.value.toLowerCase();
+
+            let result = products.filter(function(product) {
+                return product.toLowerCase().includes(searchText);
+            });
+
+            productList.innerHTML = "";
+
+            result.forEach(function(product) {
+                productList.innerHTML += "<li>" + product + "</li>";
+            });
+        }
+
+        searchBox.addEventListener("input", showProducts);
+
+        showProducts();
+    </script>
+
+</body>
+</html>
