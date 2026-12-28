@@ -1,0 +1,36 @@
+
+/* CART PAGE */
+
+.cart-image {
+    width: 100%;
+    max-height: 110px;
+    object-fit: contain;
+}
+
+.quantity-input {
+    min-width: 60px;
+}
+
+
+/* CHECKOUT PAGE */
+
+#form-message {
+    color: #198754;
+    font-weight: bold;
+}
+
+
+/* GENERAL */
+
+.add-to-cart {
+    cursor: pointer;
+}
+
+.card {
+    border: 1px solid #eeeeee;
+}
+
+.card-img-top {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
