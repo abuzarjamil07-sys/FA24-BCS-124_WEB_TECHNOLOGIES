@@ -1,0 +1,59 @@
+
+<%- include("partials/header") %>
+
+<!-- HERO -->
+<section class="hero text-center">
+    <div class="container">
+        <h1>WEAR IT EVERYWHERE</h1>
+        <p>Waterproof jewelry for 24/7 wear</p>
+        <a href="#products" class="btn btn-light">Shop now</a>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<main class="container py-5" id="products">
+    <h2 class="mb-4">Best Selling</h2>
+
+    <div class="row g-3">
+
+        <% if (products.length === 0) { %>
+            <p>No products available right now.</p>
+        <% } %>
+
+        <% products.forEach(function(product) { %>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card h-100">
+
+                    <a href="/products/<%= product._id %>">
+                        <img
+                            src="<%= product.image %>"
+                            class="card-img-top"
+                            alt="<%= product.name %>"
+                        >
+                    </a>
+
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="card-title fs-6">
+                            <%= product.name %>
+                        </h3>
+
+                        <p class="fw-bold">
+                            Rs. <%= Number(product.price).toFixed(2) %>
+                        </p>
+
+                        <a href="/products/<%= product._id %>"
+                           class="btn btn-dark mt-auto">
+                            View Product
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        <% }); %>
+
+    </div>
+</main>
+
+<%- include("partials/footer") %>

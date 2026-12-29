@@ -1,0 +1,61 @@
+
+<%- include("partials/header") %>
+
+<main class="container py-5">
+    <div class="row g-4">
+
+        <div class="col-12 col-md-6">
+            <img
+                src="<%= product.image %>"
+                class="img-fluid rounded"
+                alt="<%= product.name %>"
+            >
+        </div>
+
+        <div class="col-12 col-md-6">
+
+            <h1 class="h2"><%= product.name %></h1>
+
+            <p class="fs-4 fw-bold">
+                Rs. <%= Number(product.price).toFixed(2) %>
+            </p>
+
+            <p><%= product.description %></p>
+
+            <p>Category: <%= product.category %></p>
+
+            <p>
+                Stock:
+                <%= product.stock > 0 ? product.stock + " available" : "Out of stock" %>
+            </p>
+
+            <form action="/cart/add/<%= product._id %>" method="POST">
+
+                <label for="qty" class="form-label">Quantity</label>
+
+                <input
+                    type="number"
+                    id="qty"
+                    name="qty"
+                    class="form-control mb-3"
+                    value="1"
+                    min="1"
+                    max="7"
+                    required
+                >
+
+                <button
+                    class="btn btn-dark btn-lg w-100"
+                    type="submit"
+                    <%= product.stock <= 0 ? "disabled" : "" %>
+                >
+                    Add to Cart
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</main>
+
+<%- include("partials/footer") %>
